@@ -27,7 +27,7 @@ AI-редактор для авторов контента. Пишите для 
 ### Клонирование и установка
 
 ```bash
-git clone https://github.com/yourusername/redactory.git
+git clone https://github.com/howdeploy/redactory.git
 cd redactory
 npm install
 ```
@@ -62,7 +62,7 @@ npm run build
 1. Установите [Node.js LTS](https://nodejs.org/)
 2. Откройте PowerShell или командную строку:
    ```powershell
-   git clone https://github.com/yourusername/redactory.git
+   git clone https://github.com/howdeploy/redactory.git
    cd redactory
    npm install
    npm run dev
@@ -82,7 +82,7 @@ npm run build
    ```
 2. Клонируйте и запустите:
    ```bash
-   git clone https://github.com/yourusername/redactory.git
+   git clone https://github.com/howdeploy/redactory.git
    cd redactory
    npm install
    npm run dev
@@ -113,7 +113,7 @@ npm run build
 
 2. Клонируйте и запустите:
    ```bash
-   git clone https://github.com/yourusername/redactory.git
+   git clone https://github.com/howdeploy/redactory.git
    cd redactory
    npm install
    npm run dev
